@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sonu Kumar Thakur - Healthcare Professional Portfolio. Multilingual healthcare specialist with expertise in emergency care and patient-centered services.">
+    <meta name="keywords" content="healthcare, medical professional, multilingual, emergency care, patient care">
+    <meta name="author" content="Sonu Kumar Thakur">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Sonu Kumar Thakur - Healthcare Professional">
+    <meta property="og:description" content="Multilingual healthcare specialist with expertise in emergency care and patient-centered services.">
+    <meta property="og:type" content="website">
+    
+    <title>Sonu Kumar Thakur | Healthcare Professional Portfolio</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">
+                <img src="./profile.jpg" alt="Sonu Kumar Thakur" class="preloader-image">
+            </div>
+            <div class="preloader-text">Loading Portfolio...</div>
+            <div class="preloader-bar">
+                <div class="preloader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <img src="./profile.jpg" alt="Sonu Kumar Thakur" class="nav-logo">
+                <div class="nav-brand-text">
+                    <span class="nav-name">Sonu Kumar Thakur</span>
+                    <span class="nav-title">Healthcare Professional</span>
+                </div>
+            </div>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" data-section="home">
+                        <i class="fas fa-home"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-section="about">
+                        <i class="fas fa-user"></i>
+                        <span>About</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link" data-section="experience">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Experience</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link" data-section="education">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Education</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link" data-section="skills">
+                        <i class="fas fa-code"></i>
+                        <span>Skills</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-section="contact">
+                        <i class="fas fa-envelope"></i>
+                        <span>Contact</span>
+                    </a>
+                </li>
+            </ul>
+            
+            <div class="nav-controls">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon" id="theme-icon"></i>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+            <div class="hero-background">
+                <div class="hero-particles"></div>
+                <div class="hero-gradient"></div>
+            </div>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text" data-aos="fade-right">
+                        <div class="hero-greeting">
+                            <span class="greeting-text">Hello, I'm</span>
+                        </div>
+                        <h1 class="hero-name">
+                            <span class="name-text">Sonu Kumar</span>
+                            <span class="surname-text">Thakur</span>
+                        </h1>
+                        <div class="hero-profession">
+                            <span class="profession-text">I'm a </span>
+                            <span class="typing-text" id="typing-text"></span>
+                            <span class="cursor">|</span>
+                        </div>
+                        <p class="hero-description">
+                            Dedicated health assistant with extensive experience in emergency care, ICU support, 
+                            and surgery ward assistance. Passionate about delivering compassionate, 
+                            multilingual patient care across diverse healthcare settings.
+                        </p>
+                        
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="3">0</div>
+                                <div class="stat-label">Healthcare Facilities</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="500">0</div>
+                                <div class="stat-label">Patients Served</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="5">0</div>
+                                <div class="stat-label">Languages</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-target="2">0</div>
+                                <div class="stat-label">Years Experience</div>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn btn-primary">
+                                <span>Get In Touch</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#about" class="btn btn-secondary">
+                                <span>Learn More</span>
+                                <i class="fas fa-user"></i>
+                            </a>
+                        </div>
+                        
+                        <div class="hero-social">
+                            <a href="mailto:sonuthakur98078@gmail.com" class="social-link" aria-label="Email">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="tel:+9779807884766" class="social-link" aria-label="Phone">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image" data-aos="fade-left">
+                        <div class="image-container">
+                            <div class="image-background"></div>
+                            <div class="image-frame">
+                                <img src="./profile.jpg" alt="Sonu Kumar Thakur" class="profile-image">
+                            </div>
+                            <div class="image-decoration">
+                                <div class="decoration-circle circle-1"></div>
+                                <div class="decoration-circle circle-2"></div>
+                                <div class="decoration-circle circle-3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <div class="scroll-text">Scroll Down</div>
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text" data-aos="fade-right">
+                        <div class="about-intro">
+                            <h3>Health Assistant & Multilingual Healthcare Professional</h3>
+                            <p>
+                                I am a dedicated health assistant with extensive experience in emergency care, ICU support, 
+                                and surgery ward assistance. My passion lies in providing compassionate, 
+                                multilingual patient care across diverse healthcare settings in Nepal.
+                            </p>
+                        </div>
+                        
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <div class="detail-content">
+                                    <span class="detail-label">Experience</span>
+                                    <span class="detail-value">2+ Years</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="detail-content">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">Dhanusha, Nepal</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-language"></i>
+                                <div class="detail-content">
+                                    <span class="detail-label">Languages</span>
+                                    <span class="detail-value">5 Languages</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div class="detail-content">
+                                    <span class="detail-label">Email</span>
+                                    <span class="detail-value">sonuthakur98078@gmail.com</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="about-actions">
+                            <a href="#contact" class="btn btn-primary">
+                                <span>Hire Me</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#" class="btn btn-outline" download>
+                                <span>Download CV</span>
+                                <i class="fas fa-download"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image" data-aos="fade-left">
+                        <div class="about-img-container">
+                            <img src="./profile.jpg" alt="Sonu Kumar Thakur" class="about-img">
+                            <div class="about-img-overlay">
+                                <div class="overlay-content">
+                                    <i class="fas fa-heart-pulse"></i>
+                                    <span>Healthcare Professional</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience-section" id="experience">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">My Journey</span>
+                    <h2 class="section-title">Work Experience</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="timeline-date">06/2079 - 09/2079</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Health Assistant</h3>
+                                <span class="company">Ram Janaki Hospital Pvt. Ltd., Janakpur</span>
+                            </div>
+                            <ul class="timeline-responsibilities">
+                                <li>Emergency ward patient care and monitoring</li>
+                                <li>ICU care and critical patient support</li>
+                                <li>Surgery ward assistance and patient preparation</li>
+                                <li>Medicine ward care and medication administration</li>
+                                <li>Wound dressing and suture management</li>
+                            </ul>
+                            <div class="timeline-skills">
+                                <span class="skill-tag">Emergency Care</span>
+                                <span class="skill-tag">ICU Support</span>
+                                <span class="skill-tag">Surgical Assistance</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="timeline-date">05/2079 - 06/2079</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Health Assistant</h3>
+                                <span class="company">Shree Janaki Eye Hospital, Janakpurdham</span>
+                            </div>
+                            <ul class="timeline-responsibilities">
+                                <li>Measuring visual acuity and ocular pressure</li>
+                                <li>Learning about various eye diseases and treatments</li>
+                                <li>Assisting in eye examination procedures</li>
+                                <li>Patient care in ophthalmology department</li>
+                            </ul>
+                            <div class="timeline-skills">
+                                <span class="skill-tag">Ophthalmology</span>
+                                <span class="skill-tag">Visual Assessment</span>
+                                <span class="skill-tag">Eye Care</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="timeline-date">03/2079 - 05/2079</div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Health Assistant</h3>
+                                <span class="company">Primary Health Care Centre, Mahendranagar, Dhanusha</span>
+                            </div>
+                            <ul class="timeline-responsibilities">
+                                <li>Data collection for immunized children</li>
+                                <li>Immunization program management</li>
+                                <li>ANC (Antenatal Care) services</li>
+                                <li>Family planning care and counseling</li>
+                                <li>Blood collection and AFB sputum culture</li>
+                                <li>COVID vaccination program</li>
+                                <li>Wound cleaning and basic medical procedures</li>
+                            </ul>
+                            <div class="timeline-skills">
+                                <span class="skill-tag">Immunization</span>
+                                <span class="skill-tag">Maternal Care</span>
+                                <span class="skill-tag">COVID Response</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education-section" id="education">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">My Learning</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="education-grid">
+                    <div class="education-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-content">
+                            <h3>Diploma in PCL General Medicine</h3>
+                            <span class="institution">Mithila Technical Academy Pvt. Ltd., Janakpurdham</span>
+                            <span class="duration">2076 - 2079 (76.1%)</span>
+                            <p class="description">
+                                Comprehensive study of general medicine, patient care methodologies, 
+                                and medical procedures with practical training in healthcare settings.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="education-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="education-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="education-content">
+                            <h3>SEE (School Leaving Certificate)</h3>
+                            <span class="institution">Shree Girija Sec. School, Fulgama Bahiri</span>
+                            <span class="duration">2064 - 2075 (GPA: 2.95)</span>
+                            <p class="description">
+                                Secondary education with focus on science and mathematics, 
+                                laying the foundation for healthcare career.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" id="skills">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">What I Know</span>
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="skills-content">
+                    <div class="skills-categories">
+                        <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                            <div class="category-header">
+                                <i class="fas fa-heart-pulse"></i>
+                                <h3>Healthcare Skills</h3>
+                            </div>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <span class="skill-name">Emergency Ward Care</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="95%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">ICU Patient Care</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Surgery Ward Assistance</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="88%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Wound Dressing & Suturing</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="92%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Medication Administration</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                            <div class="category-header">
+                                <i class="fas fa-comments"></i>
+                                <h3>Professional Skills</h3>
+                            </div>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <span class="skill-name">Patient Communication</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="95%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Patient Records Management</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Administrative Skills</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Cross-team Collaboration</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="88%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">Compassionate Patient Care</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="92%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                            <div class="category-header">
+                                <i class="fas fa-language"></i>
+                                <h3>Languages</h3>
+                            </div>
+                            <div class="language-skills">
+                                <div class="language-item">
+                                    <span class="language-name">Nepali</span>
+                                    <span class="language-level">Full Professional Proficiency</span>
+                                </div>
+                                <div class="language-item">
+                                    <span class="language-name">Maithili</span>
+                                    <span class="language-level">Full Professional Proficiency</span>
+                                </div>
+                                <div class="language-item">
+                                    <span class="language-name">English</span>
+                                    <span class="language-level">Full Professional Proficiency</span>
+                                </div>
+                                <div class="language-item">
+                                    <span class="language-name">Hindi</span>
+                                    <span class="language-level">Full Professional Proficiency</span>
+                                </div>
+                                <div class="language-item">
+                                    <span class="language-name">Bhojpuri</span>
+                                    <span class="language-level">Full Professional Proficiency</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info" data-aos="fade-right">
+                        <div class="contact-intro">
+                            <h3>Let's Work Together</h3>
+                            <p>
+                                I'm always interested in new opportunities and collaborations. 
+                                Feel free to reach out if you'd like to discuss healthcare projects 
+                                or professional opportunities.
+                            </p>
+                        </div>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:sonuthakur98078@gmail.com" class="contact-value">
+                                        sonuthakur98078@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:+9779807884766" class="contact-value">
+                                        +977 9807884766
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">
+                                        Mukhiyapatti Musharniya Rural Municipality (Baheda)-05, Dhanusha, Janakpurdham, Nepal
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-social">
+                            <a href="mailto:sonuthakur98078@gmail.com" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                            <a href="tel:+9779807884766" class="social-link">
+                                <i class="fas fa-phone"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container" data-aos="fade-left">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="6" required></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Sonu Kumar Thakur. All rights reserved.</p>
+                    <p>Healthcare Professional Portfolio</p>
+                </div>
+                <div class="footer-social">
+                    <a href="mailto:sonuthakur98078@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+9779807884766" class="social-link">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

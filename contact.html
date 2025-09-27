@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact - Sonu Kumar Thakur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader-container" id="loader">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="theme-toggle" title="Toggle Dark Mode">🌓</button>
+
+  <!-- Main Content -->
+  <div class="wrap">
+    <header>
+      <div class="header-content">
+        <a href="index.html" class="brand">
+          <div class="logo">SK</div>
+          <div>
+            <h1>Sonu Kumar Thakur</h1>
+            <small>Health Assistant · Multilingual · Patient-Centered Care</small>
+          </div>
+        </a>
+        <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav>
+          <a href="index.html#about">About</a>
+          <a href="index.html#education">Education</a>
+          <a href="index.html#experience">Experience</a>
+          <a href="index.html#skills">Skills</a>
+          <a href="index.html#languages">Languages</a>
+          <a href="index.html#interests">Interests</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="contact-section">
+      <h2>Get In Touch</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="contact-card">
+            <h3>Contact Information</h3>
+            <ul class="contact-list">
+              <li>
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <strong>Email:</strong>
+                  <a href="mailto:sonuthakur98078@gmail.com">sonuthakur98078@gmail.com</a>
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-phone"></i>
+                <div>
+                  <strong>Phone:</strong>
+                  <a href="tel:+9779807884766">+977 9807884766</a>
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <strong>Address:</strong>
+                  <p>Mukhiyapatti Musharniya Rural Municipality (Baheda)-05,<br>
+                  Dhanusha, Janakpurdham, Nepal</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="social-links-card">
+            <h3>Connect With Me</h3>
+            <div class="social-links">
+              <a href="#" class="social-link" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+              <a href="#" class="social-link" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+              <a href="#" class="social-link" target="_blank"><i class="fab fa-twitter"></i> Twitter</a>
+            </div>
+          </div>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Sonu Kumar Thakur — Portfolio
+      <div class="social-links">
+        <a href="#" target="_blank" class="social-link">LinkedIn</a>
+        <a href="#" target="_blank" class="social-link">GitHub</a>
+        <a href="#" target="_blank" class="social-link">Twitter</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
